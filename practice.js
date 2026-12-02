@@ -141,3 +141,4 @@ const cheaperProducts = products
    .map(cheaper => cheaper.name);
 
 console.log(cheaperProducts)
+console.log("The Third Commit")
