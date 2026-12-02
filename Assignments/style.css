@@ -1,0 +1,98 @@
+body {
+    background-color: white;
+}
+
+body.dark {
+    background-color: #121212;
+}
+
+.btn {
+    transition: transform 0.3s ease-out;
+    color: black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 100px auto 10px auto;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    border-radius: 50rem;
+    cursor: auto;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    color: white;
+    background-color: blue;
+}
+
+.btnb {
+    transition: transform 0.3s ease-out;
+    color: black;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto 10px auto;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    border-radius: 50rem;
+    cursor: auto;
+}
+
+.btnb:hover {
+    transform: translateY(-3px);
+    color: white;
+    background-color: black;
+}
+
+div {
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    justify-content: space-between;
+    width: 250px;
+    border: 1px solid;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+.name {
+    text-align: center;
+    background-color: white;
+    border: 1px solid;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+}
+
+button {
+    color: black;
+    background-color: white;
+    border: 1px solid blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: transform 0.2s ease-out;
+}
+
+button:hover {
+    transform: scale(1.1);
+    color: white;
+    background-color: blue;
+}
+
+p {
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 700;
+}

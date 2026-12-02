@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="account.css">
+    <title>Registration Form</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Create an Account</h1>
+        </div>
+        <div class="formbody">
+            <!-- <form> -->
+                <label for="nameInput">Full Name</label>
+                <br>
+                <input type="text" id="nameInput" autofocus autocomplete="on" placeholder="Please enter your full name" required>
+                <hr>
+                <label for="emailInput">Email</label>
+                <br>
+                <input type="email" id="emailInput" autofocus autocomplete="on" placeholder="Please enter a valid email address" required>
+                <hr>
+                <label for="numberInput">Phone Number</label>
+                <br>
+                <input type="tel" id="numberInput" placeholder="Please enter a valid phone number" required>
+                <hr>
+                <label for="usernameInput">Username</label>
+                <br>
+                <input type="text" id="usernameInput" autocomplete="on" placeholder="Please enter your username" required>
+                <hr>
+                <label for="passwordInput">Password</label>
+                <br>
+                <input type="text" id="passwordInput" placeholder="Please enter a valid password" required minlength="8">
+                <hr>
+                <button class="submit" id="hiBtn" type="submit">Sign Up</button>
+                <br>
+                <p id="nameOutput"></p>
+                <p id="emailOutput"></p>
+                <p id="numberOutput"></p>
+                <p id="usernameOutput"></p>
+                <p id="passwordOutput"></p>
+            <!-- </form> -->
+        </div>
+    </div>
+    <script src="account.js"></script>
+</body>
+</html>
