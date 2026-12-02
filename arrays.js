@@ -85,3 +85,4 @@ console.log(cityFilter)
 
 const searchBox = products.filter(p => p.name.toLowerCase().includes(p.name.toLowerCase()))
 console.log(searchBox)
+console.log("Git Testing Commit")
